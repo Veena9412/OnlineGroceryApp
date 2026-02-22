@@ -1,0 +1,57 @@
+### Create Customer
+POST http://localhost:8080/customers
+Content-Type: application/json
+
+{
+  "name": "Veena",
+  "email": "veena@example.com",
+  "address": "Pune",
+  "phone": "9876543210"
+}
+
+### Get All Customers
+GET http://localhost:8080/customers
+
+### Update Customer
+PUT http://localhost:8080/customers/{id}
+Content-Type: application/json
+{
+  "name": "Updated Veena",
+  "email": "veena.new@example.com",
+  "address": "Mumbai",
+  "phone": "9999999999"
+}
+
+### Delete Customer
+DELETE http://localhost:8080/customers/{id}
+
+---
+
+### Create Grocery Item
+POST http://localhost:8080/items
+Content-Type: application/json
+
+{
+  "name": "Apple",
+  "category": "Fruit",
+  "price": 1.99,
+  "quantity": 100
+}
+### Get All Items
+GET http://localhost:8080/items
+
+---
+
+### Create Order
+POST http://localhost:8080/orders
+Content-Type: application/json
+
+{
+  "customerId": "{customerId_here}",
+  "itemIds": ["{itemId_here}"],
+  "orderDate": "2026-02-22",
+  "totalPrice": 1.99
+}
+
+### Get All Orders
+GET http://localhost:8080/orders
